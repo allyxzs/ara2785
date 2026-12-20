@@ -1,0 +1,24 @@
+# ARA 2785 — Tracker · Bats (local-first static agent)
+# Dependencies / tooling (none required, but keep the tree clean)
+node_modules/
+.npm/
+
+# Local data exports and field-note backups — never commit private observations
+*.local.json
+exports/
+backups/
+
+# Logs and caches
+*.log
+.cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
